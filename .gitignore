@@ -1,0 +1,14 @@
+node_modules
+.next
+.dist
+out
+dist
+build
+.env*
+!.env.example
+public/uploads/
+tsconfig.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
